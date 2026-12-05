@@ -1,13 +1,13 @@
-# Fresher & New Grad Jobs in India (2026 & 2027 Batch)
+# Fresher Jobs & Internships in India (2026 & 2027 Batch)
 
 <p>
   <img src="https://img.shields.io/badge/updated-daily-2ea44f" alt="Updated daily">
-  <img src="https://img.shields.io/badge/level-freshers%20%26%20entry%20level-blue" alt="Freshers and entry level">
+  <img src="https://img.shields.io/badge/level-freshers%20%26%20interns-blue" alt="Freshers and interns">
   <img src="https://img.shields.io/badge/location-India-orange" alt="India">
   <a href="https://github.com/lampzi/New-Grad-Jobs-India/stargazers"><img src="https://img.shields.io/github/stars/lampzi/New-Grad-Jobs-India?style=social" alt="GitHub stars"></a>
 </p>
 
-Fresher and entry-level **software, data, AI, product and engineering** jobs in India for the 2026 and 2027 batches. New roles are added every day, and closed ones are taken down so you don't waste time on dead links.
+Fresher and entry-level **software, data, AI, product and engineering** jobs in India for the 2026 and 2027 batches, plus **internships** in the same fields. New roles are added every day, and closed ones are taken down so you don't waste time on dead links.
 
 ⭐ **Star this repo** to find it again, and 👀 **watch** it to hear about new roles.
 
@@ -17,11 +17,11 @@ Fresher and entry-level **software, data, AI, product and engineering** jobs in 
 
 <!-- CATEGORIES_START (generated, do not edit by hand) -->
 
-| ⌨️ Software Engineering | 🧠 Data Science, AI & ML | 🧩 Product | 🗂️ Others |
-|:---:|:---:|:---:|:---:|
-| [**38** roles](#software-engineering)<br><sub>14 new this week</sub> | [**35** roles](#data-ai-ml)<br><sub>12 new this week</sub> | [**3** roles](#product)<br><sub>1 new this week</sub> | [**51** roles](#others)<br><sub>16 new this week</sub> |
+| ⌨️ Software Engineering | 🧠 Data Science, AI & ML | 🧩 Product | 🗂️ Others | 🎓 Internships |
+|:---:|:---:|:---:|:---:|:---:|
+| [**38** roles](#software-engineering)<br><sub>14 new this week</sub> | [**35** roles](#data-ai-ml)<br><sub>12 new this week</sub> | [**3** roles](#product)<br><sub>1 new this week</sub> | [**52** roles](#others)<br><sub>16 new this week</sub> | [**13** roles](#internships)<br><sub>5 new this week</sub> |
 
-<sub>**127** open roles posted in the last 30 days · **43** new this week · Last updated Dec 5, 2026</sub>
+<sub>**141** open roles posted in the last 30 days · **48** new this week · Last updated Dec 5, 2026</sub>
 
 <!-- CATEGORIES_END -->
 
@@ -31,6 +31,8 @@ Fresher and entry-level **software, data, AI, product and engineering** jobs in 
 ### Legend
 
 🔥 Top company &nbsp;·&nbsp; 🏠 Remote &nbsp;·&nbsp; 🆕 Posted in the last 24 hours
+
+For internships, **Pay** is the monthly stipend.
 
 **Apply** goes straight to the company's job page. **Save** adds the role to your free job tracker on [Lampzi](https://lampzi.com/jobs?country=IN&level=entry&type=full_time&utm_source=github&utm_medium=new-grad-india&utm_campaign=legend).
 
@@ -192,6 +194,7 @@ Fresher and entry-level **software, data, AI, product and engineering** jobs in 
 | **Cencora** | Engineer I, Workday - Time & Attendance | Pune |  | 23d | **[Apply](https://careers.cencora.com/us/en/job/CHKCENUSR2616081EXTERNALENUS)**&nbsp;·&nbsp;[Save](https://lampzi.com/jobs/amerisourcebergen/engineer-i-workday-time-attendance-gze56r?utm_source=github&utm_medium=new-grad-india&utm_campaign=row) |
 | **Pentair** | Engineer, Mechanical-1 | Noida |  | 24d | **[Apply](https://careers.pentair.com/us/en/job/PEAPENUSR24406EXTERNALENUS)**&nbsp;·&nbsp;[Save](https://lampzi.com/jobs/pentair/engineer-mechanical-1-27cvnl?utm_source=github&utm_medium=new-grad-india&utm_campaign=row) |
 | **Valeo** | Discipline Engineer | Chennai |  | 25d | **[Apply](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Discipline-Engineer_REQ2026081353)**&nbsp;·&nbsp;[Save](https://lampzi.com/jobs/valeo/discipline-engineer-i8ngy4?utm_source=github&utm_medium=new-grad-india&utm_campaign=row) |
+| **Pentair** | Graduate Engineer Trainee | Goa |  | 25d | **[Apply](https://careers.pentair.com/us/en/job/PEAPENUSR24400EXTERNALENUS)**&nbsp;·&nbsp;[Save](https://lampzi.com/jobs/pentair/graduate-engineer-trainee-fuc1qx?utm_source=github&utm_medium=new-grad-india&utm_campaign=row) |
 | 🔥 **CRED** | product design | Bengaluru |  | 28d | **[Apply](https://jobs.lever.co/cred/70783f5e-1264-4149-b165-bd3b72854da8)**&nbsp;·&nbsp;[Save](https://lampzi.com/jobs/cred/product-design-lxrf5i?utm_source=github&utm_medium=new-grad-india&utm_campaign=row) |
 | 🔥 **Intel** | SOC Functional Validation Engineer | Bengaluru |  | 29d | **[Apply](https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/SOC-Functional-Validation-Engineer_JR0288952)**&nbsp;·&nbsp;[Save](https://lampzi.com/jobs/intel/soc-functional-validation-engineer-gwne42?utm_source=github&utm_medium=new-grad-india&utm_campaign=row) |
 | **GE Vernova** | DLE Engineer - Hot Gas Path | Bengaluru |  | 29d | **[Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Bengaluru/DLE-Engineer---Hot-Gas-Path_R5058064-2)**&nbsp;·&nbsp;[Save](https://lampzi.com/jobs/ge-vernova/dle-engineer-hot-gas-path-ypzyco?utm_source=github&utm_medium=new-grad-india&utm_campaign=row) |
@@ -199,6 +202,29 @@ Fresher and entry-level **software, data, AI, product and engineering** jobs in 
 | **McCormick** | Cybersecurity Analyst, Offensive Security | Gurugram |  | 29d | **[Apply](https://careers.mccormick.com/job/GURGAON-Cybersecurity-Analyst%2C-Offensive-Security-122001/1437794000/)**&nbsp;·&nbsp;[Save](https://lampzi.com/jobs/mccormick/cybersecurity-analyst-offensive-security-a7pfjb?utm_source=github&utm_medium=new-grad-india&utm_campaign=row) |
 
 <sub>Also hiring: [**Eaton** +2](https://lampzi.com/jobs?company=eaton&level=entry&utm_source=github&utm_medium=new-grad-india&utm_campaign=more) · [**Emerson** +1](https://lampzi.com/jobs?company=emerson&level=entry&utm_source=github&utm_medium=new-grad-india&utm_campaign=more)</sub>
+
+---
+
+<a id="internships"></a>
+## 🎓 Internships
+
+<sub>[↑ Back to categories](#jump-to-a-category)</sub>
+
+| Company | Role | Location | Pay | Posted | Links |
+|---|---|---|---|:---:|:---:|
+| **SambaNova** | Cloud Platform Engineer Intern (India) 🆕 | Bengaluru |  | today | **[Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004)**&nbsp;·&nbsp;[Save](https://lampzi.com/jobs/sambanova/cloud-platform-engineer-intern-india-omkzhd?utm_source=github&utm_medium=new-grad-india&utm_campaign=row) |
+| **Eaton** | Apprentice. IT. Infrastructure Admin Program | Pune |  | 1d | **[Apply](https://eaton.eightfold.ai/careers/job/687239705382)**&nbsp;·&nbsp;[Save](https://lampzi.com/jobs/eaton/apprentice-it-development-program-lsqszp?utm_source=github&utm_medium=new-grad-india&utm_campaign=row) |
+| **Honeywell** | Intern Bachelors AI | Bengaluru |  | 3d | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161176)**&nbsp;·&nbsp;[Save](https://lampzi.com/jobs/honeywell/intern-bachelors-ai-soao9h?utm_source=github&utm_medium=new-grad-india&utm_campaign=row) |
+| **Honeywell** | Intern Bachelors Software Eng | Bengaluru |  | 6d | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161711)**&nbsp;·&nbsp;[Save](https://lampzi.com/jobs/honeywell/intern-bachelors-software-eng-o9w6cu?utm_source=github&utm_medium=new-grad-india&utm_campaign=row) |
+| **Honeywell** | Intern Bachelors Hardware Eng (ECE) | Hyderabad |  | 6d | **[Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161644)**&nbsp;·&nbsp;[Save](https://lampzi.com/jobs/honeywell/intern-bachelors-hardware-eng-ece-52xvxa?utm_source=github&utm_medium=new-grad-india&utm_campaign=row) |
+| **Eaton** | Apprentice. IT. Development Program | Pune |  | 8d | **[Apply](https://eaton.eightfold.ai/careers/job/687240496341)**&nbsp;·&nbsp;[Save](https://lampzi.com/jobs/eaton/apprentice-it-development-program-4qhlxd?utm_source=github&utm_medium=new-grad-india&utm_campaign=row) |
+| **OakNorth** | Intern - Gen AI | Gurugram |  | 16d | **[Apply](https://jobs.ashbyhq.com/oaknorth/9bb335d1-9f05-4034-aee9-e62a9b3dcf97)**&nbsp;·&nbsp;[Save](https://lampzi.com/jobs/oaknorth/intern-gen-ai-xvikva?utm_source=github&utm_medium=new-grad-india&utm_campaign=row) |
+| **Thales** | Embedded Software Intern | Bengaluru |  | 25d | **[Apply](https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0347902EXTERNALENGLOBAL)**&nbsp;·&nbsp;[Save](https://lampzi.com/jobs/thales/embedded-software-intern-40x8jm?utm_source=github&utm_medium=new-grad-india&utm_campaign=row) |
+| **Thales** | Software Intern | Bengaluru |  | 25d | **[Apply](https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0347867EXTERNALENGLOBAL)**&nbsp;·&nbsp;[Save](https://lampzi.com/jobs/thales/software-intern-ufacj7?utm_source=github&utm_medium=new-grad-india&utm_campaign=row) |
+| **Thales** | TechPub Intern | Bengaluru |  | 25d | **[Apply](https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0347993EXTERNALENGLOBAL)**&nbsp;·&nbsp;[Save](https://lampzi.com/jobs/thales/techpub-intern-uf8v3o?utm_source=github&utm_medium=new-grad-india&utm_campaign=row) |
+| **Thales** | Hardware Intern | Bengaluru |  | 25d | **[Apply](https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0347897EXTERNALENGLOBAL)**&nbsp;·&nbsp;[Save](https://lampzi.com/jobs/thales/hardware-intern-hbsrye?utm_source=github&utm_medium=new-grad-india&utm_campaign=row) |
+| **Thales** | Mechanical Intern | Bengaluru |  | 25d | **[Apply](https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0347954EXTERNALENGLOBAL)**&nbsp;·&nbsp;[Save](https://lampzi.com/jobs/thales/mechanical-intern-rhhxie?utm_source=github&utm_medium=new-grad-india&utm_campaign=row) |
+| 🔥 **Paypal** | Software Engineer Intern | Bengaluru<br>Chennai |  | 26d | **[Apply](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921)**&nbsp;·&nbsp;[Save](https://lampzi.com/jobs/paypal/software-engineer-intern-uxuq1x?utm_source=github&utm_medium=new-grad-india&utm_campaign=row) |
 
 <!-- LISTINGS_END -->
 
